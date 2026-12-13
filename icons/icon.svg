@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="0" fill="#ffd6e0"/>
+  <g fill="#ffeef3"><circle cx="70" cy="80" r="14"/><circle cx="440" cy="110" r="10"/><circle cx="90" cy="430" r="10"/><circle cx="450" cy="420" r="16"/></g>
+  <!-- diary book -->
+  <rect x="126" y="104" width="270" height="320" rx="34" fill="#ff8fab"/>
+  <rect x="146" y="104" width="250" height="320" rx="30" fill="#fff8f1"/>
+  <rect x="126" y="104" width="44" height="320" rx="20" fill="#ff8fab"/>
+  <g stroke="#f3d5de" stroke-width="8" stroke-linecap="round">
+    <line x1="200" y1="300" x2="360" y2="300"/><line x1="200" y1="340" x2="330" y2="340"/>
+  </g>
+  <!-- heart -->
+  <path d="M283 262c-48-30-74-56-74-86 0-22 17-38 38-38 15 0 28 8 36 20 8-12 21-20 36-20 21 0 38 16 38 38 0 30-26 56-74 86z" fill="#ff6f93"/>
+  <!-- strap -->
+  <rect x="370" y="236" width="44" height="40" rx="12" fill="#ffd36e"/>
+</svg>
