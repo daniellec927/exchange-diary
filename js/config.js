@@ -8,8 +8,8 @@
 //  (Never put the "service_role" / secret key here.)
 // ============================================================
 
-export const SUPABASE_URL = '';      // e.g. 'https://abcdxyz.supabase.co'
-export const SUPABASE_ANON_KEY = ''; // the long "anon" / "publishable" key
+export const SUPABASE_URL = 'https://mrhorpcxhlbfcifbdjde.supabase.co';      // e.g. 'https://abcdxyz.supabase.co'
+export const SUPABASE_ANON_KEY = 'sb_publishable_8rzBK1Q1eDWLm04Ne160bQ_1DUBHSmI'; // the long "anon" / "publishable" key
 
 // Supabase logins need an email, but friends just pick an ID.
 // We quietly turn the ID "mina" into "mina@exchange-diary.example.com".
